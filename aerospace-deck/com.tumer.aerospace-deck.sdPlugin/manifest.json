@@ -4,11 +4,10 @@
 	"Author": "tumer",
 	"Actions": [
 		{
-			"Name": "Counter",
-			"UUID": "com.tumer.aerospace-deck.increment",
+			"Name": "Workspace",
+			"UUID": "com.tumer.aerospace-deck.workspace",
 			"Icon": "imgs/actions/counter/icon",
-			"Tooltip": "Displays a count, which increments by one on press.",
-			"PropertyInspectorPath": "ui/increment-counter.html",
+			"Tooltip": "Displays apps in an AeroSpace workspace.",
 			"Controllers": [
 				"Keypad"
 			],
