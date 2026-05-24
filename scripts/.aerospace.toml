@@ -1,0 +1,7 @@
+exec-on-workspace-change = [
+    '/path/to/python',
+    '/path/to/aerospace-deck-bridge.py',
+]
+
+[[on-window-detected]]
+run = 'exec-and-forget /path/to/python /path/to/aerospace-deck-bridge.py'
