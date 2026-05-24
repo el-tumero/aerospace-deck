@@ -8,6 +8,7 @@
 			"UUID": "com.tumer.aerospace-deck.workspace",
 			"Icon": "imgs/actions/counter/icon",
 			"Tooltip": "Displays apps in an AeroSpace workspace.",
+			"PropertyInspectorPath": "ui/workspace.html",
 			"Controllers": [
 				"Keypad"
 			],
